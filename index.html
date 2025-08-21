@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>ランダム画像表示</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+    img {
+      width: 100vw;
+      height: 100vh;
+      object-fit: fill; /* 縦横比を無視して画面いっぱいに拡大 */
+    }
+  </style>
+</head>
+<body>
+  <img id="randomImage" src="" alt="ランダム画像">
+
+  <script>
+    // 画像のリスト
+    const images = ["image1.jpg", "image2.jpg"];
+
+    // ランダムに選択
+    const randomIndex = Math.floor(Math.random() * images.length);
+    document.getElementById("randomImage").src = images[randomIndex];
+  </script>
+</body>
+</html>
